@@ -1,0 +1,10 @@
+{
+  "name": "pipeline-frontend",
+  "version": "1.0.0",
+  "description": "Frontend de pilotage du pipeline multi-agents",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
